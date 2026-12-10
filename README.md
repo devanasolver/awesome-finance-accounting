@@ -83,6 +83,7 @@ Scan, track and share costs.
 Connect bank data and move money.
 
 - [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) ![stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=flat&label=%E2%98%85) - Self-hosted Bitcoin payment processor with no fees. _(MIT)_
+- [chcbz/kit](https://github.com/chcbz/kit) ![stars](https://img.shields.io/github/stars/chcbz/kit?style=flat&label=%E2%98%85) - Checks net amounts by row and compares the payout total with a known bank deposit in the browser without bank access or API keys (by the author). _(MIT)_
 - [jsvine/pdfplumber](https://github.com/jsvine/pdfplumber) ![stars](https://img.shields.io/github/stars/jsvine/pdfplumber?style=flat&label=%E2%98%85) - Extract text and tables from PDFs. _(MIT)_
 - [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ![stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=flat&label=%E2%98%85) - Open-source payments switch that routes across processors. _(Apache-2.0)_
 - [plaid/plaid-python](https://github.com/plaid/plaid-python) ![stars](https://img.shields.io/github/stars/plaid/plaid-python?style=flat&label=%E2%98%85) - Official Python library for the Plaid API. The service behind it is paid. _(MIT)_

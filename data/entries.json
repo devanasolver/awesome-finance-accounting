@@ -24,6 +24,14 @@
     "last_commit": "2026-10-16"
   },
   {
+    "repo": "chcbz/kit",
+    "category": "bank",
+    "description": "Checks net amounts by row and compares the payout total with a known bank deposit in the browser without bank access or API keys (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-10",
+    "last_commit": "2026-12-10"
+  },
+  {
     "repo": "frappe/erpnext",
     "category": "accounting",
     "description": "Open-source ERP with accounting, inventory and HR.",
