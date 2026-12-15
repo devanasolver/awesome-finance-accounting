@@ -262,5 +262,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-10-13"
+  },
+  {
+    "repo": "viftode4/shopify-payout-to-qbo",
+    "category": "accounting",
+    "description": "Converts Shopify payout CSVs into QuickBooks Online journal entries offline, without an account or paid keys (by the author).",
+    "license": "NOASSERTION",
+    "verified": "2026-12-15",
+    "last_commit": "2026-12-15"
   }
 ]
