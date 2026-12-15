@@ -44,6 +44,7 @@ Books, ledgers and small-business suites.
 - [ledger/ledger](https://github.com/ledger/ledger) ![stars](https://img.shields.io/github/stars/ledger/ledger?style=flat&label=%E2%98%85) - Command-line double-entry accounting tool. _(check repo)_
 - [ledgersmb/LedgerSMB](https://github.com/ledgersmb/LedgerSMB) ![stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=flat&label=%E2%98%85) - Open-source accounting and ERP for small businesses. _(check repo)_
 - [odoo/odoo](https://github.com/odoo/odoo) ![stars](https://img.shields.io/github/stars/odoo/odoo?style=flat&label=%E2%98%85) - Open-source business apps including accounting and invoicing. _(check repo)_
+- [viftode4/shopify-payout-to-qbo](https://github.com/viftode4/shopify-payout-to-qbo) ![stars](https://img.shields.io/github/stars/viftode4/shopify-payout-to-qbo?style=flat&label=%E2%98%85) - Converts Shopify payout CSVs into QuickBooks Online journal entries offline, without an account or paid keys (by the author). _(check repo)_
 
 ## Invoicing and billing
 

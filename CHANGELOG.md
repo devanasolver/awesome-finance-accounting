@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added viftode4/shopify-payout-to-qbo under Accounting and ERP.
+
 ## 2026-10-18
 
 - First version: 33 verified repos in 8 categories.
