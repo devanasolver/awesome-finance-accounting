@@ -60,6 +60,7 @@ Track money you own.
 
 - [actualbudget/actual](https://github.com/actualbudget/actual) ![stars](https://img.shields.io/github/stars/actualbudget/actual?style=flat&label=%E2%98%85) - Local-first personal finance app with envelope budgeting. _(MIT)_
 - [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) ![stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=flat&label=%E2%98%85) - Free and open-source personal finance manager. _(AGPL-3.0)_
+- [pixelnotestudio/seller-delivery-calculators](https://github.com/pixelnotestudio/seller-delivery-calculators) ![stars](https://img.shields.io/github/stars/pixelnotestudio/seller-delivery-calculators?style=flat&label=%E2%98%85) - Ten free single-file browser calculators for savings goals, emergency funds, take-home pay, year-end tax and seller fees; no sign-up and no paid keys. (by the author) _(MIT)_
 
 ## Plain-text accounting
 

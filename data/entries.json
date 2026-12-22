@@ -262,5 +262,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-10-13"
+  },
+  {
+    "repo": "pixelnotestudio/seller-delivery-calculators",
+    "category": "personal",
+    "description": "Ten free single-file browser calculators for savings goals, emergency funds, take-home pay, year-end tax and seller fees; no sign-up and no paid keys. (by the author)",
+    "license": "MIT",
+    "verified": "2026-12-22",
+    "last_commit": "2026-12-22"
   }
 ]
